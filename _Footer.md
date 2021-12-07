@@ -1,1 +1,1 @@
-Data Visualisation - 2021/2022 
+Data Visualization - 2021/2022 
