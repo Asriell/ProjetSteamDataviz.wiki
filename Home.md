@@ -42,3 +42,4 @@ N/A
 
 # Esquisses
 
+![Esquisse1:tempsParJour.](https://github.com/Asriell/ProjetSteamDataviz/blob/main/Wiki/Esquisse1_tempsParJour.png)
