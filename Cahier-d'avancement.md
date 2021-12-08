@@ -27,5 +27,8 @@
 4. Comment peut-on visualiser les temps de jeu par période (lundi vs dimanche, période d'examens vs vacances)
 5. Comment peut-on trouver la catégorie la plus populaire
 
+* Rédaction du document de cadrage.
+* Réalisation des esquisses de notre projet.
+
 
 
