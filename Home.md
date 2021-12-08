@@ -45,3 +45,5 @@ N/A
 ![Esquisse1:tempsParJour.](https://github.com/Asriell/ProjetSteamDataviz/blob/main/Wiki/Esquisse1_tempsParJour.png)
 
 ##### Esquisse répondant à la question : À quelle fréquence joue-t-on aux jeux vidéos par unité de temps (afin de mieux gérer son temps de jeu) ?
+
+![Esquisse2:ComparaisonPeriodes](https://github.com/Asriell/ProjetSteamDataviz/blob/main/Wiki/Esquisse2_ComparaisonPeriodes.png)
