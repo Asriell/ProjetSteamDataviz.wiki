@@ -47,3 +47,7 @@ N/A
 ##### Esquisse répondant à la question : À quelle fréquence joue-t-on aux jeux vidéos par unité de temps (afin de mieux gérer son temps de jeu) ?
 
 ![Esquisse2:ComparaisonPeriodes](https://github.com/Asriell/ProjetSteamDataviz/blob/main/Wiki/Esquisse2_ComparaisonPeriodes.png)
+
+##### Esquisse répondant à la question : Comment visualiser les temps de jeu par période (lundi vs dimanche, période d'exam vs vacances) ?
+
+"Pour un joueur, quelles sont les catégories les plus populaires ? Quelles sont les tendances (effets de mode) ?" --> On n'a pas encore trop d'idée, on le fera en prolongement du projet
