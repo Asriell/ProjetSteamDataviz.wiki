@@ -30,5 +30,24 @@
 * Rédaction du document de cadrage.
 * Réalisation des esquisses de notre projet.
 
+## Rapport du 09/12 au 14/12
+
+* Premiers dialogues avec l'api Steam, avec un script Python
+* On s'est rendus compte que l'API Steam ne nous donnait pas d'informations assez précises.
+* Décision de faire notre propre scraping des données sur une VM, avec un script Python.
+
+## Rapport du 14/12 au 06/01
+
+* Scraping des données pendant les vacances
+* Début de création du barchart (première visualisation)
+* Début du template
+
+## Rapport du 06/01 au 12/01
+
+* Finalisation du premier barchart
+* Création de la deuxième et de la troisième visualisation.
+* Finalisation du template
+
+
 
 
