@@ -55,7 +55,8 @@
 * Corriger les problèmes de contraste : On a éclairci les légendes/axes
 * Corriger les problèmes de mise en page : On a corrigé les problèmes de scrolling en réduisant la taille du barchart pour qu'il tienne sur la page. On a mis les légendes sur le côté.
 * Corriger la deuxième visualisation : On a regroupé les 30 jours du mois sur 4 semaines pour la deuxième visualisation.
-* Changer la palette de couleur
+* On a changé la palette de couleur
+* On a amélioré l'affichage de l'axe des y sur le barchart.
 
 ### NICE TO DO 
 
