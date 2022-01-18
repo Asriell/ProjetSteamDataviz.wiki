@@ -45,9 +45,19 @@
 ## Rapport du 06/01 au 12/01
 
 * Finalisation du premier barchart
-* Création de la deuxième et de la troisième visualisation.
+* Création de la deuxième et de la troisième visualisation(piecharts).
 * Finalisation du template
+* Soutenance du projet
 
+## Rapport du 12/01 au 19/01
+
+### MUST TO DO
+* Corriger les problèmes de contraste : On a éclairci les légendes/axes
+* Corriger les problèmes de mise en page : On a corrigé les problèmes de scrolling en réduisant la taille du barchart pour qu'il tienne sur la page. On a mis les légendes sur le côté.
+* Corriger la deuxième visualisation : On a regroupé les 30 jours du mois sur 4 semaines pour la deuxième visualisation.
+* Changer la palette de couleur
+
+### NICE TO DO 
 
 
 
