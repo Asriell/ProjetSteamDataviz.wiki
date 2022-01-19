@@ -59,6 +59,6 @@
 * On a amélioré l'affichage de l'axe des y sur le barchart.
 
 ### NICE TO DO 
-
+* Ajout d'une visualisation qui va présenter la durée de jeu durant les différents moments de la journée ( quatrième pie chart ).
 
 
